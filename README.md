@@ -4,6 +4,17 @@ This project explores traffic sign classification using classical image processi
 
 The notebook builds a handcrafted pipeline using filtering, enhancement, segmentation, and feature-based processing to study how far traditional computer vision methods can go on a multi-class traffic sign task.
 
+## Dataset
+
+This project uses the **German Traffic Sign Recognition Benchmark (GTSRB)** dataset.
+
+GTSRB is a large real-world traffic sign classification benchmark designed for **single-image, multi-class classification**.
+
+### Official Source
+
+- Dataset page: https://benchmark.ini.rub.de/gtsrb_dataset.html
+- Download access: available from the official GTSRB dataset page
+
 ## Techniques Used
 
 - Mean filtering
