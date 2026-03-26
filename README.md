@@ -43,3 +43,11 @@ The current saved results in `metrics.txt` show very low overall accuracy, which
 ## Summary
 
 This project is best framed as a methodology and learning project focused on classical image processing, with included artifacts showing the recorded output of the approach.
+
+## Team
+
+This project was completed as a group project.
+
+- Abdullah Sipra
+- Ibrahim Ansari (https://github.com/M-ibby04)
+- Saad Ahmad Khan (https://github.com/saadK3)
